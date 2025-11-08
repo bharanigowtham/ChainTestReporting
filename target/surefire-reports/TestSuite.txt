@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 21.705 s <<< FAILURE! - in TestSuite
+pageTitleTest(mytests.OrangeHRMTest)  Time elapsed: 0.077 s  <<< FAILURE!
+java.lang.AssertionError: expected [30-Day Advanced Free Trial | OrangeHRM] but found [Account Login]
+	at mytests.OrangeHRMTest.pageTitleTest(OrangeHRMTest.java:14)
+
+pageURLTest(mytests.OrangeHRMTest)  Time elapsed: 0.02 s  <<< FAILURE!
+java.lang.AssertionError: expected [true] but found [false]
+	at mytests.OrangeHRMTest.pageURLTest(OrangeHRMTest.java:21)
+

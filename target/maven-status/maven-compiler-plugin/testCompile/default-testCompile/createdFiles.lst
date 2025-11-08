@@ -1,0 +1,4 @@
+base\BaseTest.class
+mytests\SearchPageTest.class
+mytests\OrangeHRMTest.class
+mytests\LoginTest.class

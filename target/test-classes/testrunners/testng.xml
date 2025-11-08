@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="TestNG Regression Suite" verbose="3" thread-count="3" parallel="tests">
+
+    <listeners>
+        <listener class-name="com.aventstack.chaintest.plugins.ChainTestListener" />
+    </listeners> 
+
+
+    <test name="Login Page Test">
+        <parameter name="url" value="https://naveenautomationlabs.com/opencart/index.php?route=account/login"/>
+        <parameter name="browser" value="chrome"/>
+
+        <classes>
+            <class name="mytests.LoginTest"/>
+        </classes>
+    </test>
+    
+    <test name="Orange HRM Test">
+        <parameter name="url" value="https://naveenautomationlabs.com/opencart/index.php?route=account/login"/>
+        <parameter name="browser" value="chrome"/>
+
+        <classes>
+            <class name="mytests.OrangeHRMTest"/>
+        </classes>
+    </test>
+    
+    <test name="Search Page Test">
+        <parameter name="url" value="https://naveenautomationlabs.com/opencart/index.php?route=account/login"/>
+        <parameter name="browser" value="chrome"/>
+
+        <classes>
+            <class name="mytests.SearchPageTest"/>
+        </classes>
+    </test>
+    
+</suite>
